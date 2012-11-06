@@ -18,7 +18,7 @@ You may be interested in becoming a farmer.  By watching a task archive on for a
 
 ## Sharing tasks
 
-You may find a task that needs doing.  You can share this task with the public, with a shared group or specific individuals.  You come back later and see the activity in this task.
+You may find a task that needs doing.  You can share this task with the public, with a shared group or specific individuals.  You come back later and see the activity related to this task.
 
 ## Friends
 
