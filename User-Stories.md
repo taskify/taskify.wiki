@@ -17,6 +17,17 @@ A remote working is paid according to how quickly they can complete a project.  
 ## Pay Per Task
 
 A peer to peer task payment system can be established, or group to peer, or peer to group.  This can facilitate the bringing together of producers and consumers to increase economic production. 
+
+## Positive Reputation
+
+A person might be active in helping out in their local community.  After time he can be rated by others and given a positive reputation, karma, or alternative currencies.
+
+# Local Community
+
+## Unemployed work
+
+Someone may have been unemployed for 3 months.  However they may have volunteered for a number of projects while out of work.  A record can be established of contributions, that could be presented, say, to the unemployment office.
+
 # Technical Innovation
 
 ## Command Line
