@@ -76,7 +76,7 @@ People learning a new task can shadow an expert.  See what they do in real time,
 
 Given your task stream it should be possible to create documentation and time lines that are presented for the correct audience based on work done.  In many cases this could avoid the duplication of effort of work and documentation, saving time and capital.
 
-# 3. Payments
+# 3. Payments and Markets
 
 ![browsing](http://cdn2.iconfinder.com/data/icons/finance_icons/PNG/png128/coins.png "Browsing")
 
@@ -95,6 +95,10 @@ A person might be active in helping out in their local community.  After time he
 ## Marketplace
 
 A marketplace for tasks can bring people together to compete for possible tasks.  The marketplace will match parties based on their preferences.
+
+## Find an expert
+
+if a task originator needs to find an expert to complete one of their tasks. they should be able to offer the task to the market and look at the history of tasks of people biding to complete the task.
 
 # 4. Local Community
 
