@@ -113,3 +113,7 @@ Your task universe should be able to project onto a wall.  Any number of innovat
 ## Time based tasks
 
 Tasks can be unlocked based on time.  For example a child can receive a code at a 11:30am to open their pack lunch, but not before.
+
+## Your robot friend
+
+Robots can be used to perform tidying operations on your task list, archiving, remembering and informing you of what's important and when.
