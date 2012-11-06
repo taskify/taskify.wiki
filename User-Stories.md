@@ -69,3 +69,7 @@ A developer wishes to use taskify but does not with to run a browser or rich cli
 ## Encryption
 
 It should be possible to encrypt tasks such that you can store them on a less trusted server in a way so that you are the only one that can read it.  This may be appropriate, for example, or a personal diary.
+
+## Projection
+
+Your task universe should be able to project onto a wall.  Any number of innovative displays should be possible, in the styles, of "Minority Report", for example.
