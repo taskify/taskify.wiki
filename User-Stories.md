@@ -32,9 +32,13 @@ A person completing a project can review the way in which they completed a task 
 
 A remote working is paid according to how quickly they can complete a project.  Using taskify it may be possible to complete work fast, which in turn, has a direct impact on income.  This will allow the developer to have either more free time, or higher pay, depending on their preference.
 
-## Coaching
+## Life Coaching
 
 You may wish to share your task archive with a life coach.  In this way give the priorities in your life another set of perspectives in order to see what changes could make the most positive impact in your daily life.
+
+## Expert Evaluation
+
+You may wish to share your task archive with an expert in your field. In this way they can establish your 'leaks' on what you can improve easily, or offer tips and short cuts that you may not have previously considered.
 
 # Payments
 
