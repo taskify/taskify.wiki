@@ -72,6 +72,8 @@ People learning a new task can shadow an expert.  See what they do in real time,
 
 Given your task stream it should be possible to create documentation and time lines that are presented for the correct audience based on work done.  In many cases this could avoid the duplication of effort of work and documentation, saving time and capital.
 
+![browsing](http://cdn2.iconfinder.com/data/icons/finance_icons/PNG/png128/coins.png "Browsing")
+
 # 3. Payments
 
 ## Pay Per Task
