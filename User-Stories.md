@@ -88,6 +88,8 @@ Complementary currencies can be created at well, or via time banks, LETS schemes
 
 A person might be active in helping out in their local community.  After time he can be rated by others and given a positive reputation, karma, or alternative currencies.
 
+![Community](http://icons.iconarchive.com/icons/dryicons/aesthetica-2/128/community-users-icon.png "Community")
+
 # 4. Local Community
 
 ## Accredited volunteer work
@@ -106,6 +108,8 @@ The fire department wishes to distribute smoke detectors to the local community.
 
 It can often take several weeks to get simple tasks such as a hair cut approved for foster children.  A more efficient and secure task approval system could help make such procedures more efficient.
 
+![Technology](http://static.guim.co.uk/sys-images/Film/Pix/pictures/2002/06/27/mr235.jpg "Technology")
+
 # 5. Technical Innovation
 
 ## Command Line
@@ -116,7 +120,7 @@ A developer wishes to use taskify but does not with to run a browser or rich cli
 
 It should be possible to encrypt tasks such that you can store them on a less trusted server in a way so that you are the only one that can read it.  This may be appropriate, for example, or a personal diary.
 
-## Projection
+## Projecter
 
 Your task universe should be able to project onto a wall.  Any number of innovative displays should be possible, in the styles, of "Minority Report", for example.  Realtime updates will also be a seamless experience.
 
