@@ -1,6 +1,9 @@
 ## Existing Standards
 
-ICalendar 
-CalDAV
-CardDAV
-Task Warrior http://tasktools.org/rfcs/index.html
+### ICalendar 
+### CalDAV
+### CardDAV
+### SyncML
+### iSync
+### YAML
+### Task Warrior http://tasktools.org/rfcs/index.html
