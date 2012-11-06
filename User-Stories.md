@@ -32,7 +32,7 @@ Secure matching engines should enable you to discover other people with similar 
 
 Create new task lists and categories on the fly and link them together.  One for "ideas" one for "home" etc.  Link them together in a tree or web.
 
-== By Importance / Urgency
+## By Importance / Urgency
 
 Based on the time management theories of Randy Pausch, it is advantageous to work on important tasks rather than working on urgent tasks, where possible.  A convenient method of organization and prioritization of tasks should be built into the interface, and also the AI helpers.
 
