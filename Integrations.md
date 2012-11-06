@@ -1,6 +1,6 @@
 Possible Integrations
 
-# Likely Ingegrations
+# Likely Integrations (Task Apps)
 
 ## Tabulator
 
@@ -9,3 +9,5 @@ Possible Integrations
 ## Task Warrior
 
 ## W3C Issue Tracker
+
+## Facebook
