@@ -36,9 +36,9 @@ Create new task lists and categories on the fly and link them together.  One for
 
 Based on the time management theories of Randy Pausch, it is advantageous to work on important tasks rather than working on urgent tasks, where possible.  A convenient method of organization and prioritization of tasks should be built into the interface, and also the AI helpers.
 
-![productivity](http://img.brothersoft.com/icon/softimage/s/sublimessages-443559-1298273690.jpeg "Productivity")
-
 # 2. Productivity
+
+![productivity](http://img.brothersoft.com/icon/softimage/s/sublimessages-443559-1298273690.jpeg "Productivity")
 
 ## Quantified self
 
@@ -76,9 +76,9 @@ People learning a new task can shadow an expert.  See what they do in real time,
 
 Given your task stream it should be possible to create documentation and time lines that are presented for the correct audience based on work done.  In many cases this could avoid the duplication of effort of work and documentation, saving time and capital.
 
-![browsing](http://cdn2.iconfinder.com/data/icons/finance_icons/PNG/png128/coins.png "Browsing")
-
 # 3. Payments
+
+![browsing](http://cdn2.iconfinder.com/data/icons/finance_icons/PNG/png128/coins.png "Browsing")
 
 ## Pay Per Task
 
@@ -92,9 +92,9 @@ Complementary currencies can be created at well, or via time banks, LETS schemes
 
 A person might be active in helping out in their local community.  After time he can be rated by others and given a positive reputation, karma, or alternative currencies.
 
-![Community](http://icons.iconarchive.com/icons/dryicons/aesthetica-2/128/community-users-icon.png "Community")
-
 # 4. Local Community
+
+![Community](http://icons.iconarchive.com/icons/dryicons/aesthetica-2/128/community-users-icon.png "Community")
 
 ## Accredited volunteer work
 
@@ -112,9 +112,9 @@ The fire department wishes to distribute smoke detectors to the local community.
 
 It can often take several weeks to get simple tasks such as a hair cut approved for foster children.  A more efficient and secure task approval system could help make such procedures more efficient.
 
-![Technology](http://static.guim.co.uk/sys-images/Film/Pix/pictures/2002/06/27/mr235.jpg "Technology")
-
 # 5. Technical Innovation
+
+![Technology](http://static.guim.co.uk/sys-images/Film/Pix/pictures/2002/06/27/mr235.jpg "Technology")
 
 ## Command Line
 
