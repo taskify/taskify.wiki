@@ -105,3 +105,7 @@ It should be possible to encrypt tasks such that you can store them on a less tr
 ## Projection
 
 Your task universe should be able to project onto a wall.  Any number of innovative displays should be possible, in the styles, of "Minority Report", for example.  Realtime updates will also be a seamless experience.
+
+## Time based tasks
+
+Tasks can be unlocked based on time.  For example a child can receive a code at a 11:30am to open their pack lunch, but not before.
