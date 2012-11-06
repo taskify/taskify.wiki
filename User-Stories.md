@@ -1,5 +1,19 @@
 Below are a list of user stories that taskify could be applied to.  
 
+# Task Surfing
+
+## Browsing the task space
+
+Users can browse tasks by any number of means.  For example by tag, by specific interest, by local projects that need attention, by global need, by voted curation, or by free text search.
+
+## Following the tasks of others
+
+You may wish to browse the task list of a famous person. e.g. check out what Richard Branson has on his public or shared task list.
+
+## By profession
+
+You may be interested in becoming a farmer.  By watching a task archive on for a given professions you can get a good idea on what that person does on a day to day basis.
+
 # Productivity
 
 ## Quantified self
