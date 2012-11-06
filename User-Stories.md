@@ -1,3 +1,13 @@
+# Productivity
+
+## Quantified self
+
+A productivity hacker can evaluate their productivity over a certain time period and find patterns which enable them to work more effectively, say, at a certain time of day, or day of the week.  Conversely, can establish times or patterns which are appropriate for downtime.
+
+## Self Assessment
+
+A person completing a project can review the way in which they completed a task by playing back what happened at a later time.  From such patterns can be established better ways of working.
+
 ## Remote Worker Income
 
 A remote working is paid according to how quickly they can complete a project.  Using taskify it may be possible to complete work fast, which in turn, has a direct impact on income.  This will allow the developer to have either more free time, or higher pay, depending on their preference.
