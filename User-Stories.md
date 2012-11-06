@@ -1,6 +1,6 @@
 Below are a list of user stories that taskify could be applied to.  The idea is a global surfable space for task lists that obey the GTD principles of "low fatigue" and "high trust".
 
-# Task Surfing
+# 1. Task Browsing
 
 ## Browsing the task space
 
@@ -24,7 +24,11 @@ Browse the task lists of your friends.  Someone has a birthday coming up, you ca
 
 ## Serendipity
 
-Secure matching engines should enable you to discover other people with similar interests to you.  You type in "world peace" and see the message "181 other people are interested in solving this issue -- would you like to connect".   Using advanced crypto techniques it should be possible to do this securely and anonymously as preferred.
+Secure matching engines should enable you to discover other people with similar interests to you.  You type in "world peace" and see the message "181 other people are interested in solving this issue -- would you like to connect".   Using advanced crypto techniques it should be possible to do this securely and anonymously as preferred
+
+## By category
+
+Create new task lists and categories on the fly and link them together.  One for "ideas" one for "home" etc.  Link them together in a tree or web.
 
 # Productivity
 
