@@ -32,6 +32,8 @@ Secure matching engines should enable you to discover other people with similar 
 
 Create new task lists and categories on the fly and link them together.  One for "ideas" one for "home" etc.  Link them together in a tree or web.
 
+![productivity](http://img.brothersoft.com/icon/softimage/s/sublimessages-443559-1298273690.jpeg "Productivity")
+
 # 2. Productivity
 
 ## Quantified self
