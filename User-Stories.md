@@ -14,6 +14,10 @@ You may wish to browse the task list of a famous person. e.g. check out what Ric
 
 You may be interested in becoming a farmer.  By watching a task archive on for a given professions you can get a good idea on what that person does on a day to day basis.
 
+## Sharing tasks
+
+You may find a task that needs doing.  You can share this task with the public, with a shared group or specific individuals.  You come back later and see the activity in this task.
+
 # Productivity
 
 ## Quantified self
@@ -61,3 +65,7 @@ The fire department wishes to distribute smoke detectors to the local community.
 ## Command Line
 
 A developer wishes to use taskify but does not with to run a browser or rich client.  The main functions of taskify should be available from the command line.  In this way, also, a robot can curate, search and organize tasks.
+
+## Encryption
+
+It should be possible to encrypt tasks such that you can store them on a less trusted server in a way so that you are the only one that can read it.  This may be appropriate, for example, or a personal diary.
