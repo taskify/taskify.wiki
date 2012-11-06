@@ -32,6 +32,10 @@ A person completing a project can review the way in which they completed a task 
 
 A remote working is paid according to how quickly they can complete a project.  Using taskify it may be possible to complete work fast, which in turn, has a direct impact on income.  This will allow the developer to have either more free time, or higher pay, depending on their preference.
 
+## Coaching
+
+You may wish to share your task archive with a life coach.  In this way give the priorities in your life another set of perspectives in order to see what changes could make the most positive impact in your daily life.
+
 # Payments
 
 ## Pay Per Task
@@ -59,6 +63,10 @@ If you curate tasks and projects well (for example by secure voting) it can beco
 ## Fire Department
 
 The fire department wishes to distribute smoke detectors to the local community.  However a large percentage will not open the door, particularly the most vulnerable people in society.  You could imagine a task system where local residents are encouraged to help arrange appointments, perhaps with league tables of who has done most, directly statistically translatable into saved lives. 
+
+## Foster Parents
+
+It can often take several weeks to get simple tasks such as a hair cut approved for foster children.  A more efficient and secure task approval system could help make such procedures more efficient.
 
 # Technical Innovation
 
