@@ -1,4 +1,4 @@
-Below are a list of user stories that taskify could be applied to.  
+Below are a list of user stories that taskify could be applied to.  The idea is a global surfable space for task lists that obey the GTD principles of "low fatigue" and "high trust".
 
 # Task Surfing
 
@@ -18,11 +18,23 @@ You may be interested in becoming a farmer.  By watching a task archive on for a
 
 You may find a task that needs doing.  You can share this task with the public, with a shared group or specific individuals.  You come back later and see the activity in this task.
 
+## Friends
+
+Browse the task lists of your friends.  Someone has a birthday coming up, you can see what would really make them happy, or simply do things for one another spontaneously.  You can get notifications when someone helps you or your group out, and vice versa.
+
+## Serendipity
+
+Secure matching engines should enable you to discover other people with similar interests to you.  You type in "world peace" and see the message "181 other people are interested in solving this issue -- would you like to connect".   Using advanced crypto techniques it should be possible to do this securely and anonymously as preferred.
+
 # Productivity
 
 ## Quantified self
 
 A productivity hacker can evaluate their productivity over a certain time period and find patterns which enable them to work more effectively, say, at a certain time of day, or day of the week.  Conversely, can establish times or patterns which are appropriate for downtime.
+
+## Gamification
+
+Adding a reward or score for breaking down tasks into a logic tree and solving the next steps can be that little boost that helps make your work day that little bit more fun.  Alternatively whole game ecosystems could be based on the solving of tasks piece by piece and sharing with your social circle.
 
 ## Self Assessment
 
@@ -39,6 +51,14 @@ You may wish to share your task archive with a life coach.  In this way give the
 ## Expert Evaluation
 
 You may wish to share your task archive with an expert in your field. In this way they can establish your 'leaks' on what you can improve easily, or offer tips and short cuts that you may not have previously considered.
+
+## Improved Pomodoro
+
+You can have an improved version of Pomodoro that is based on how much work you do, before giving yourself a break, rather than, simply a time based system.  In this way you can optimize learning, attention span and output.
+
+## Education
+
+People learning a new task can shadow an expert.  See what they do in real time, imagine that situation.  Alternative the interface can become interactive in real time allowing the user to try things out and get instant feedback.  
 
 # Payments
 
@@ -84,4 +104,4 @@ It should be possible to encrypt tasks such that you can store them on a less tr
 
 ## Projection
 
-Your task universe should be able to project onto a wall.  Any number of innovative displays should be possible, in the styles, of "Minority Report", for example.
+Your task universe should be able to project onto a wall.  Any number of innovative displays should be possible, in the styles, of "Minority Report", for example.  Realtime updates will also be a seamless experience.
