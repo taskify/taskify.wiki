@@ -64,9 +64,9 @@ You may wish to share your task archive with a life coach.  In this way give the
 
 You may wish to share your task archive with an expert in your field. In this way they can establish your 'leaks' on what you can improve easily, or offer tips and short cuts that you may not have previously considered.
 
-## Improved Pomodoro
+## Alternative to Pomodoro
 
-You can have an improved version of Pomodoro that is based on how much work you do, before giving yourself a break, rather than, simply a time based system.  In this way you can optimize learning, attention span and output.
+You can have an alternative version of Pomodoro that is based not only on time, but also, on how much work you do, before giving yourself a break.  In this way you can optimize learning, attention span and output, in a way that suits your working habits.
 
 ## Education
 
