@@ -1,5 +1,7 @@
 Below are a list of user stories that taskify could be applied to.  The idea is a global surfable space for task lists that obey the GTD principles of "low fatigue" and "high trust".
 
+![browsing](http://cdn1.iconfinder.com/data/icons/beos/BeOS_NetPositive.png "Browsing")
+
 # 1. Task Browsing
 
 ## Browsing the Global task space
