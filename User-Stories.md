@@ -18,6 +18,10 @@ A remote working is paid according to how quickly they can complete a project.  
 
 A peer to peer task payment system can be established, or group to peer, or peer to group.  This can facilitate the bringing together of producers and consumers to increase economic production. 
 
+## Complementary Currencies
+
+Complementary currencies can be created at well, or via time banks, LETS schemes or barter, in cases where there is sufficient trust to quantify value.  
+
 ## Positive Reputation
 
 A person might be active in helping out in their local community.  After time he can be rated by others and given a positive reputation, karma, or alternative currencies.
