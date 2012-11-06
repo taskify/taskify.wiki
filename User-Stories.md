@@ -80,7 +80,7 @@ A person might be active in helping out in their local community.  After time he
 
 # Local Community
 
-## Unemployed work
+## Accredited volunteer work
 
 Someone may have been unemployed for 3 months.  However they may have volunteered for a number of projects while out of work.  A record can be established of contributions, that could be presented, say, to the unemployment office.
 
