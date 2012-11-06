@@ -117,3 +117,7 @@ Tasks can be unlocked based on time.  For example a child can receive a code at 
 ## Your robot friend
 
 Robots can be used to perform tidying operations on your task list, archiving, remembering and informing you of what's important and when.
+
+## Buiding itself
+
+Taskify can break itself down into tasks and essentially build itself, much in the same way that a 3D printer can recursively replicate.
