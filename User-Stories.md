@@ -2,7 +2,7 @@ Below are a list of user stories that taskify could be applied to.  The idea is 
 
 # 1. Task Browsing
 
-## Browsing the task space
+## Browsing the Global task space
 
 Users can browse tasks by any number of means.  For example by tag, by specific interest, by local projects that need attention, by global need, by voted curation, or by free text search.
 
@@ -30,7 +30,7 @@ Secure matching engines should enable you to discover other people with similar 
 
 Create new task lists and categories on the fly and link them together.  One for "ideas" one for "home" etc.  Link them together in a tree or web.
 
-# Productivity
+# 2. Productivity
 
 ## Quantified self
 
@@ -68,7 +68,7 @@ People learning a new task can shadow an expert.  See what they do in real time,
 
 Given your task stream it should be possible to create documentation and time lines that are presented for the correct audience based on work done.  In many cases this could avoid the duplication of effort of work and documentation, saving time and capital.
 
-# Payments
+# 3. Payments
 
 ## Pay Per Task
 
@@ -82,7 +82,7 @@ Complementary currencies can be created at well, or via time banks, LETS schemes
 
 A person might be active in helping out in their local community.  After time he can be rated by others and given a positive reputation, karma, or alternative currencies.
 
-# Local Community
+# 4. Local Community
 
 ## Accredited volunteer work
 
@@ -100,7 +100,7 @@ The fire department wishes to distribute smoke detectors to the local community.
 
 It can often take several weeks to get simple tasks such as a hair cut approved for foster children.  A more efficient and secure task approval system could help make such procedures more efficient.
 
-# Technical Innovation
+# 5. Technical Innovation
 
 ## Command Line
 
@@ -122,6 +122,10 @@ Tasks can be unlocked based on time.  For example a child can receive a code at 
 
 Robots can be used to perform tidying operations on your task list, archiving, remembering and informing you of what's important and when.
 
-## Buiding itself
+## Integrations
+
+The universal and web scale nature of taskify via linked data, allows it to integrate with almost any system out there.  In this way, taskify can become a gateway to the universe of projects, and rewards, on the Web.
+
+## Taskify Building itself
 
 Taskify can break itself down into tasks and essentially build itself, much in the same way that a 3D printer can recursively replicate.
