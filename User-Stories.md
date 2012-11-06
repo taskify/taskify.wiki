@@ -60,6 +60,10 @@ You can have an improved version of Pomodoro that is based on how much work you 
 
 People learning a new task can shadow an expert.  See what they do in real time, imagine that situation.  Alternative the interface can become interactive in real time allowing the user to try things out and get instant feedback.  
 
+## Auto Documentation
+
+Given your task stream it should be possible to create documentation and time lines that are presented for the correct audience based on work done.  In many cases this could avoid the duplication of effort of work and documentation, saving time and capital.
+
 # Payments
 
 ## Pay Per Task
