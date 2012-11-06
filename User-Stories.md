@@ -92,6 +92,10 @@ Complementary currencies can be created at well, or via time banks, LETS schemes
 
 A person might be active in helping out in their local community.  After time he can be rated by others and given a positive reputation, karma, or alternative currencies.
 
+## Marketplace
+
+A marketplace for tasks can bring people together to compete for possible tasks.  The marketplace will match parties based on their preferences.
+
 # 4. Local Community
 
 ![Community](http://icons.iconarchive.com/icons/dryicons/aesthetica-2/128/community-users-icon.png "Community")
