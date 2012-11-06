@@ -14,6 +14,9 @@ A remote working is paid according to how quickly they can complete a project.  
 
 # Payments
 
+## Pay Per Task
+
+A peer to peer task payment system can be established, or group to peer, or peer to group.  This can facilitate the bringing together of producers and consumers to increase economic production. 
 # Technical Innovation
 
 ## Command Line
