@@ -28,6 +28,10 @@ A person might be active in helping out in their local community.  After time he
 
 Someone may have been unemployed for 3 months.  However they may have volunteered for a number of projects while out of work.  A record can be established of contributions, that could be presented, say, to the unemployment office.
 
+## Local Projects
+
+If you curate tasks and projects well (for example by secure voting) it can become like a community kickstarter.  You could imagine this as a more efficient and more democratic way of allocating capital for local projects, leading to better returns on investment.
+
 # Technical Innovation
 
 ## Command Line
