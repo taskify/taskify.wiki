@@ -4,6 +4,8 @@ Possible Integrations
 
 ## Tabulator
 
+## Email
+
 ## Twitter
 
 ## Task Warrior
