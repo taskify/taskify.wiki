@@ -12,11 +12,11 @@ Each task comes with a free form text area.  In this way you can divide tasks in
 
 You can drag and drop boxes so that they appear in the right column at the right place
 
-## Mark as done
+### Mark as done
 
 Click the tick box
 
-## Close task
+### Close task
 
 Click the X button top right
 
