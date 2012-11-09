@@ -24,6 +24,9 @@ Click the X button top right
 
 ## Task Attributes
 
+![task atributes](http://lizardsystems.com/remote-process-explorer/img/remote-process-explorer-logo.png
+ "Task Attributes")
+
 ### Set priority
 
 You can set priorities to urgent and/or important by clicking the icons top left.
