@@ -26,7 +26,7 @@ Browse the task lists of your friends.  Someone has a birthday coming up, you ca
 
 ### Wedding planning
 
-So much to do, who's there to help.  Do you really know all the hidden talents of all your friends and extended family.  Taskify and find out, what's a one of task for you may be everyday basic for someone else.
+So much to do, who's there to help.  Do you really know all the hidden talents of all your friends and extended family?  Taskify and find out, what's a one of task for you may be everyday basic for someone else.
 
 ### Serendipity
 
