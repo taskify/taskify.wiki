@@ -1,4 +1,4 @@
-Below are a list of user stories that taskify could be applied to.  The idea is a global surfable space for task lists that obey the GTD principles of "low fatigue" and "high trust".
+Here follows a list of user stories, uses which Taskify could be applied to.  The idea is a global surfable space for task lists that obey the GTD principles of "low fatigue" and "high trust".
 
 # 1. Easy Task Browsing
 
@@ -10,7 +10,7 @@ Users can browse tasks by any number of means.  For example by tag, by specific 
 
 ### Following the tasks of others
 
-You may wish to browse the task list of a famous person. e.g. check out what Richard Branson has on his public or shared task list.
+You may wish to browse the task list of a famous person. e.g. check out what Richard Branson has on his public or shared task list.  Who might be the first politician to log their manifesto as a task list and be monitored by the electorate on their progress - now there's a challenge!
 
 ### By profession
 
@@ -23,6 +23,10 @@ You may find a task that needs doing.  You can share this task with the public, 
 ### Friends
 
 Browse the task lists of your friends.  Someone has a birthday coming up, you can see what would really make them happy, or simply do things for one another spontaneously.  You can get notifications when someone helps you or your group out, and vice versa.
+
+### Wedding planning
+
+So much to do, who's there to help.  Do you really know all the hidden talents of all your friends and extended family.  Taskify and find out, what's a one of task for you may be everyday basic for someone else.
 
 ### Serendipity
 
@@ -99,7 +103,7 @@ A marketplace for tasks can bring people together to compete for possible tasks.
 
 ### Find an expert
 
-if a task originator needs to find an expert to complete one of their tasks. they should be able to offer the task to the market and look at the history of tasks of people biding to complete the task.
+If a task originator needs to find an expert to complete one of their tasks. they should be able to offer the task to the market and look at the history of tasks of people biding to complete the task.
 
 # 4. Local Community Benefits
 
