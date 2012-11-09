@@ -73,6 +73,8 @@ Every click gives you 5 points.  Every new line gives 5 points.  Deleting a row 
 
 ## Cloud
 
+![cloud](http://www.upenn.edu/computing/isc/home/catalog/assets/icons/cloud.png "cloud")
+
 ### Save
 
 Click on cloud and add a storage provider.  If you dont have one right now a guide will be produced to explain how to get one in future.  Saving will save all the tasks in a list and also your task tree.
