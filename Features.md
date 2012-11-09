@@ -45,6 +45,9 @@ Tags can be added in the blue box at the very top left
 
 Once you have a tag you can add it to each task using the dropdown top right
 
+### Change column names
+
+Just click on a column name to change it and the system will remember it.
 
 ## Tree
 
