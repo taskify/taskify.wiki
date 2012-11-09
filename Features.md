@@ -57,6 +57,8 @@ Add these to your tree for a convenient navigation system.
 
 ## Login
 
+![login](http://cdn5.iconfinder.com/data/icons/IS_CMS/128/user_login.png "login")
+
 ### Autologin
 
 Taskify auto logs you in using strong authentication via your secure certificate.  A secure certificate can be obtained from https://my-profile.eu/profile.php
