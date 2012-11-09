@@ -36,7 +36,7 @@ Create new task lists and categories on the fly and link them together.  One for
 
 Based on the time management theories of Randy Pausch, it is advantageous to work on important tasks rather than working on urgent tasks, where possible.  A convenient method of organization and prioritization of tasks should be built into the interface, and also the AI helpers.
 
-# 2. Productivity improvement
+# 2. Productivity Improvement
 
 ![productivity](http://img.brothersoft.com/icon/softimage/s/sublimessages-443559-1298273690.jpeg "Productivity")
 
@@ -101,7 +101,7 @@ A marketplace for tasks can bring people together to compete for possible tasks.
 
 if a task originator needs to find an expert to complete one of their tasks. they should be able to offer the task to the market and look at the history of tasks of people biding to complete the task.
 
-# 4. Local Community benefits
+# 4. Local Community Benefits
 
 ![Community](http://icons.iconarchive.com/icons/dryicons/aesthetica-2/128/community-users-icon.png "Community")
 
@@ -117,11 +117,11 @@ If you curate tasks and projects well (for example by secure voting) it can beco
 
 The fire department wishes to distribute smoke detectors to the local community.  However a large percentage will not open the door, particularly the most vulnerable people in society.  You could imagine a task system where local residents are encouraged to help arrange appointments, perhaps with league tables of who has done most, directly statistically translatable into saved lives. 
 
-### Foster Parents
+### Foster Parent support
 
 It can often take several weeks to get simple tasks such as a hair cut approved for foster children.  A more efficient and secure task approval system could help make such procedures more efficient.
 
-# 5. Technical Innovation enablement
+# 5. Technical Innovation Enablement
 
 ![Technology](http://static.guim.co.uk/sys-images/Film/Pix/pictures/2002/06/27/mr235.jpg "Technology")
 
