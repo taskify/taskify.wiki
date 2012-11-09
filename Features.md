@@ -65,6 +65,8 @@ Taskify auto logs you in using strong authentication via your secure certificate
 
 ## Score
 
+![score](http://icons.iconarchive.com/icons/mattahan/buuf/128/Activity-Monitor-System-Monitor-or-Task-Manager-icon.png "score")
+
 ### Self Assessment 
 
 Every click gives you 5 points.  Every new line gives 5 points.  Deleting a row gives 5 points.  Permanent records will be set in future for burndowns analysis etc.
