@@ -1,0 +1,70 @@
+## Simple Task Entry
+
+### Write a task
+
+Taskify revolves around the task box.  Enter some text and it will be there next time you go to your browser.
+
+### Logic trees
+
+Each task comes with a free form text area.  In this way you can divide tasks into actionable items and then cross them off one by one.
+
+### Move tasks around
+
+You can drag and drop boxes so that they appear in the right column at the right place
+
+## Mark as done
+
+Click the tick box
+
+## Close task
+
+Click the X button top right
+
+## Task Attributes
+
+### Set priority
+
+You can set priorities to urgent and/or important by clicking the icons top left.
+
+### Add Tag
+
+Tags can be added in the blue box at the very top left
+
+### Add Tag to task
+
+Once you have a tag you can add it to each task using the dropdown top right
+
+## Login
+
+### Autologin
+
+Taskify auto logs you in via your certificate
+
+## Score
+
+### Self Assessment 
+
+Every click gives you 5 points.  Every new line gives 5 points.  Deleting a row gives 5 points.  Permanent records will be set in future for burndowns analysis etc.
+
+## Tree
+
+### Task Tree
+
+You can have many task lists of the form:
+
+- http://home.taskify.org
+- http://ideas.taskify.org
+- http://shopping.taskify.org
+- http://urgent.work.taskify.org
+
+Add these to your tree for a convenient navigation system.
+
+## Cloud
+
+### Save
+
+Click on cloud and add a storage provider.  If you dont have one right now a guide will be produced to explain how to get one in future.  Saving will save all the tasks in a list and also your task tree.
+
+## Load
+
+Load will load all the tasks that you have saved to the cloud and also your task tree
