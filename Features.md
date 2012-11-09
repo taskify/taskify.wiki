@@ -79,7 +79,7 @@ Every click gives you 5 points.  Every new line gives 5 points.  Deleting a row 
 
 ### Save
 
-Click on cloud and add a storage provider.  If you dont have one right now a guide will be produced to explain how to get one in future.  Saving will save all the tasks in a list and also your task tree.
+Click on cloud and add a storage provider.  If you dont have one right now a guide will be produced to explain how to get one in future, but http://data.fm can be used for personal and academic use.  Saving will save all the tasks in a list and also your task tree.
 
 ### Load
 
