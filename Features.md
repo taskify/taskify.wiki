@@ -52,7 +52,7 @@ Add these to your tree for a convenient navigation system.
 
 ### Autologin
 
-Taskify auto logs you in via your certificate
+Taskify auto logs you in using strong authentication via your secure certificate.  A secure certificate can be obtained from https://my-profile.eu/profile.php
 
 ## Score
 
