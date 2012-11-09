@@ -8,6 +8,10 @@ http://taskify.org
 
 Taskify revolves around the task box.  Enter some text and it will be there next time you go to your browser.
 
+### Add a new task
+
+Once you are already inside a task box press ENTER TWICE to create a new task beneath.
+
 ### Logic trees
 
 Each task comes with a free form text area.  In this way you can divide tasks into actionable items and then cross them off one by one.
