@@ -16,4 +16,6 @@ Possible Integrations
 
 ## Github Issue Tracker
 
+## Ubuntu
+
 ## Tomboy notes
