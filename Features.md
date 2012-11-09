@@ -34,17 +34,6 @@ Tags can be added in the blue box at the very top left
 
 Once you have a tag you can add it to each task using the dropdown top right
 
-## Login
-
-### Autologin
-
-Taskify auto logs you in via your certificate
-
-## Score
-
-### Self Assessment 
-
-Every click gives you 5 points.  Every new line gives 5 points.  Deleting a row gives 5 points.  Permanent records will be set in future for burndowns analysis etc.
 
 ## Tree
 
@@ -59,12 +48,24 @@ You can have many task lists of the form:
 
 Add these to your tree for a convenient navigation system.
 
+## Login
+
+### Autologin
+
+Taskify auto logs you in via your certificate
+
+## Score
+
+### Self Assessment 
+
+Every click gives you 5 points.  Every new line gives 5 points.  Deleting a row gives 5 points.  Permanent records will be set in future for burndowns analysis etc.
+
 ## Cloud
 
 ### Save
 
 Click on cloud and add a storage provider.  If you dont have one right now a guide will be produced to explain how to get one in future.  Saving will save all the tasks in a list and also your task tree.
 
-## Load
+### Load
 
 Load will load all the tasks that you have saved to the cloud and also your task tree
