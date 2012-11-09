@@ -80,7 +80,7 @@ Taskify auto logs you in using strong authentication via your secure certificate
 
 Every click gives you 5 points.  Every new line gives 5 points.  Deleting a row gives 5 points.  Permanent records will be set in future for burndowns analysis etc.
 
-### Focus
+### Focus function
 
 Click the focus button to highlight the task you are working on.  Other distractions will be greyed out until you successfully complete the task, or hit unfocus.
 
@@ -92,10 +92,10 @@ Click the focus button to highlight the task you are working on.  Other distract
 
 Click on cloud and add a storage provider.  If you dont have one right now a guide will be produced to explain how to get one in future, but http://data.fm can be used for personal and academic use.
 
-### Save
+### Save from Cloud
 
 Saving will save all the tasks in a list and also your task tree.
 
-### Load
+### Load to Cloud
 
 Load will load all the tasks that you have saved to the cloud and also your task tree
