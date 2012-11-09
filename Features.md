@@ -39,7 +39,7 @@ You can set priorities to urgent and/or important by clicking the icons top left
 
 ### Add Tag
 
-Tags can be added in the blue box at the very top left
+Custom Tags can be added in the blue box at the very top left.  Simply enter a tag name in the box, and hit the blue tag button.
 
 ### Add Tag to task
 
