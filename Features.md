@@ -49,7 +49,7 @@ Once you have a tag you can add it to each task using the dropdown top right
 
 Just click on a column name to change it and the system will remember it.
 
-## Tree
+## Tree branching
 
 ![task tree](http://icons.iconarchive.com/icons/fasticon/freestyle/128/tree-icon.png "Task Tree")
 
@@ -64,7 +64,7 @@ You can have many task lists of the form:
 
 Add these to your task tree (click tree) for a convenient navigation system.
 
-## Login
+## Login simply and securely
 
 ![login](http://cdn5.iconfinder.com/data/icons/IS_CMS/128/user_login.png "login")
 
@@ -72,7 +72,7 @@ Add these to your task tree (click tree) for a convenient navigation system.
 
 Taskify auto logs you in using strong authentication via your secure certificate.  A secure certificate can be obtained from https://my-profile.eu/profile.php
 
-## Score
+## Score Tracking
 
 ![score](http://icons.iconarchive.com/icons/mattahan/buuf/128/Activity-Monitor-System-Monitor-or-Task-Manager-icon.png "score")
 
@@ -84,7 +84,7 @@ Every click gives you 5 points.  Every new line gives 5 points.  Deleting a row 
 
 Click the focus button to highlight the task you are working on.  Other distractions will be greyed out until you successfully complete the task, or hit unfocus.
 
-## Cloud
+## Tasks in Clouds
 
 ![cloud](http://www.upenn.edu/computing/isc/home/catalog/assets/icons/cloud.png "cloud")
 
