@@ -79,6 +79,7 @@ Given your task stream it should be possible to create documentation and time li
 # 3. Frictionless Payments and Markets
 
 ![browsing](http://cdn2.iconfinder.com/data/icons/finance_icons/PNG/png128/coins.png "Browsing")
+![Monies](https://www.e4.com/images/mb/E4/fonejacker/editorial/george_reg.jpg)
 
 ### Pay Per Task
 
