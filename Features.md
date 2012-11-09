@@ -73,6 +73,10 @@ Taskify auto logs you in using strong authentication via your secure certificate
 
 Every click gives you 5 points.  Every new line gives 5 points.  Deleting a row gives 5 points.  Permanent records will be set in future for burndowns analysis etc.
 
+### Focus
+
+Click the focus button to highlight the task you are working on.  Other distractions will be greyed out until you successfully complete the task, or hit unfocus.
+
 ## Cloud
 
 ![cloud](http://www.upenn.edu/computing/isc/home/catalog/assets/icons/cloud.png "cloud")
