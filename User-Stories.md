@@ -120,7 +120,7 @@ The fire department wishes to distribute smoke detectors to the local community.
 
 It can often take several weeks to get simple tasks such as a hair cut approved for foster children.  A more efficient and secure task approval system could help make such procedures more efficient.
 
-# 5. Technical Innovation ennablement
+# 5. Technical Innovation enablement
 
 ![Technology](http://static.guim.co.uk/sys-images/Film/Pix/pictures/2002/06/27/mr235.jpg "Technology")
 
