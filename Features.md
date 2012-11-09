@@ -2,6 +2,8 @@
 
 ### Write a task
 
+![task entry](http://cdn.portableapps.com/TaskCoachPortable_128.png "Task Entry")
+
 Taskify revolves around the task box.  Enter some text and it will be there next time you go to your browser.
 
 ### Logic trees
