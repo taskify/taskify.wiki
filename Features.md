@@ -42,6 +42,8 @@ Once you have a tag you can add it to each task using the dropdown top right
 
 ## Tree
 
+![task tree](http://icons.iconarchive.com/icons/fasticon/freestyle/128/tree-icon.png "Task Tree")
+
 ### Task Tree
 
 You can have many task lists of the form:
