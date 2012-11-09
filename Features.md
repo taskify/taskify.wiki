@@ -28,7 +28,7 @@ Click the tick box
 
 Click the X button top right
 
-## Task Attributes
+## Task Attribute assignment
 
 ![task atributes](http://lizardsystems.com/remote-process-explorer/img/remote-process-explorer-logo.png
  "Task Attributes")
