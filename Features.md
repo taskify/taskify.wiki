@@ -101,3 +101,5 @@ Saving will save all the tasks in a list and also your task tree.
 ### Load to Cloud
 
 Load will load all the tasks that you have saved to the cloud and also your task tree
+
+_See Also User Stories: https://github.com/taskify/taskify/wiki/User-Stories_
