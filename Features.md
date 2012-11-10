@@ -37,6 +37,8 @@ Click the X button top right
 
 You can set priorities to urgent and/or important by clicking the icons top left.
 
+_Much of the philosophy of taskify was inspired by Randy Pausch: http://www.youtube.com/watch?v=oTugjssqOT0_
+
 ### Add Tag
 
 Custom Tags can be added in the blue box at the very top left.  Simply enter a tag name in the box, and hit the blue tag button.
