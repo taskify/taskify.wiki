@@ -1,3 +1,47 @@
 # Tabulator
 
 http://www.w3.org/2005/01/wf/flow
+
+###  Classes
+    Change
+    Closed
+    Creation
+    Message
+    NoTerminalState
+    Open
+    Product
+    Task
+    TerminalState
+    Tracker
+    Transition
+###  Properties
+    allowedTransitions
+    assigneeClass
+    assignee
+    assignment
+    attachment
+    creates
+    date
+    dateDue
+    deliverable
+    dependent
+    final
+    goalDescription
+    initialState
+    issue
+    issueCategory
+    issueClass
+    message
+    modifiedBy
+    recipient
+    requires
+    screenShot
+    sender
+    source
+    stateStore
+    subscriber
+    successCriteria
+    task
+    terminalOutput
+    testData
+    tracker
