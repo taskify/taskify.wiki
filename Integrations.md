@@ -23,3 +23,5 @@ Possible Integrations
 ## Astrid
 
 https://github.com/todoroo/astrid/wiki/Third-Party-API
+
+## Google Tasks
