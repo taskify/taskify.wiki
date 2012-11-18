@@ -19,3 +19,7 @@ Possible Integrations
 ## Ubuntu
 
 ## Tomboy notes
+
+## Astrid
+
+https://github.com/todoroo/astrid/wiki/Third-Party-API
