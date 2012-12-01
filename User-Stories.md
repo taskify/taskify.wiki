@@ -116,6 +116,8 @@ Someone may have been unemployed for 3 months.  However they may have volunteere
 
 If you curate tasks and projects well (for example by secure voting) it can become like a community kickstarter.  You could imagine this as a more efficient and more democratic way of allocating capital for local projects, leading to better returns on investment.
 
+Reference video: https://www.youtube.com/watch?v=f1pS1emZP6A&feature=g-all
+
 ### Fire Department
 
 The fire department wishes to distribute smoke detectors to the local community.  However a large percentage will not open the door, particularly the most vulnerable people in society.  You could imagine a task system where local residents are encouraged to help arrange appointments, perhaps with league tables of who has done most, directly statistically translatable into saved lives. 
