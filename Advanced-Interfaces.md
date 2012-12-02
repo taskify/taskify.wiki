@@ -1,3 +1,7 @@
+## Clear
+
+http://vimeo.com/35693267
+
 ## Famo.us
 
 http://www.youtube.com/watch?feature=player_embedded&v=fzBC20B5dsk
