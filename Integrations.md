@@ -33,3 +33,7 @@ http://getontracks.org/
 ## Ubuntu Tasks
 
 http://sonrisesoftware.wordpress.com/ubuntu-tasks/
+
+## Nitro
+
+http://nitrotasks.com/
