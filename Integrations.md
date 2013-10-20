@@ -29,3 +29,7 @@ https://github.com/todoroo/astrid/wiki/Third-Party-API
 ## Get on Tracks
 
 http://getontracks.org/
+
+## Ubuntu Tasks
+
+http://sonrisesoftware.wordpress.com/ubuntu-tasks/
