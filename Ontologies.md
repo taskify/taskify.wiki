@@ -1,3 +1,11 @@
+# Taskify
+
+https://taskify.org/ns/task
+
+### Properties
+   urgent
+   important
+
 # Tabulator
 
 http://www.w3.org/2005/01/wf/flow
