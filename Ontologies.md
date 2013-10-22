@@ -60,3 +60,7 @@ http://www.w3.org/2005/01/wf/flow
 # ical
 
 http://www.w3.org/2002/12/cal/ical
+
+# nepomuk ncal
+
+http://www.semanticdesktop.org/ontologies/ncal/
