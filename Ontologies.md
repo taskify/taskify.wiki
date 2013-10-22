@@ -3,8 +3,11 @@
 https://taskify.org/ns/task
 
 ### Properties
-   urgent
-   important
+    important
+    urgent
+    column
+    hasTask
+    position
 
 # Tabulator
 
