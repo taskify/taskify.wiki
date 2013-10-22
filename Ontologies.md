@@ -64,3 +64,7 @@ http://www.w3.org/2002/12/cal/ical
 # nepomuk ncal
 
 http://www.semanticdesktop.org/ontologies/ncal/
+
+# nepomuk task model
+
+http://www.semanticdesktop.org/ontologies/2008/05/20/tmo/
